@@ -4,10 +4,10 @@ A modular AI voice assistant built in Python that runs **entirely on your comput
 
 Jarvis can:
 
-- 🎤 Listen to your voice
-- 📝 Convert speech to text using Whisper
-- 🧠 Generate responses using a local Large Language Model (Qwen via Ollama)
-- 🗣️ Speak the response aloud using macOS Text-to-Speech
+- Listen to your voice
+- Convert speech to text using Whisper
+- Generate responses using a local Large Language Model (Qwen via Ollama)
+- Speak the response aloud using macOS Text-to-Speech
 
 This project was built as a learning project while following good software engineering practices such as modular programming and separation of concerns.
 
